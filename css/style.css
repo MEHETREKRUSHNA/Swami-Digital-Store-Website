@@ -1,0 +1,2019 @@
+/* =====================================
+   Swami Digital Store
+   Premium Digital Store CSS
+===================================== */
+
+
+/* Google Font */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    color:#222;
+    background:#fafafa;
+    line-height:1.6;
+
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+a{
+    text-decoration:none;
+}
+
+
+/* Container */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+
+
+/* ================= HERO ================= */
+
+
+.hero{
+
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:70px 8%;
+
+    background:
+    linear-gradient(135deg,#fff7e6,#ffffff);
+
+}
+
+
+.hero-content{
+
+    max-width:600px;
+
+}
+
+
+.hero h1{
+
+    font-size:48px;
+    font-weight:700;
+    line-height:1.3;
+    color:#222;
+
+}
+
+
+.hero h1 strong{
+
+    color:#ff7a00;
+
+}
+
+
+.hero p{
+
+    margin:25px 0;
+    font-size:18px;
+    color:#555;
+
+}
+
+
+
+.hero-buttons{
+
+    display:flex;
+    gap:20px;
+
+}
+
+
+
+.btn{
+
+    padding:13px 30px;
+    border-radius:30px;
+    font-weight:600;
+    display:inline-block;
+    transition:.3s;
+
+}
+
+
+.primary{
+
+    background:#ff7a00;
+    color:white;
+
+}
+
+
+.primary:hover{
+
+    background:#e56700;
+    transform:translateY(-3px);
+
+}
+
+
+.secondary{
+
+    border:2px solid #ff7a00;
+    color:#ff7a00;
+
+}
+
+
+.secondary:hover{
+
+    background:#ff7a00;
+    color:white;
+
+}
+
+
+
+/* Hero Book */
+
+
+.hero-image{
+
+    display:flex;
+    justify-content:center;
+
+}
+
+
+.book-card{
+
+    width:280px;
+    height:330px;
+
+    background:white;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.12);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    font-size:70px;
+
+    animation:float 3s infinite ease-in-out;
+
+}
+
+
+
+.book-card h3{
+
+    font-size:22px;
+    margin-top:15px;
+
+}
+
+
+.book-card p{
+
+    color:#777;
+
+}
+
+
+@keyframes float{
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+}
+
+
+
+
+
+/* ================= SECTION ================= */
+
+
+section{
+
+    padding:70px 0;
+
+}
+
+
+h2{
+
+    text-align:center;
+    font-size:36px;
+    margin-bottom:15px;
+
+}
+
+
+.section-text{
+
+    text-align:center;
+    color:#666;
+    margin-bottom:40px;
+
+}
+
+
+
+/* ================= FEATURES ================= */
+
+
+.feature-grid,
+.review-grid{
+
+    width:90%;
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.feature-card,
+.review-card,
+.faq-box{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.07);
+
+}
+
+
+.feature-card h3{
+
+    color:#ff7a00;
+
+}
+
+
+
+
+/* ================= REVIEWS ================= */
+
+
+.review-card p{
+
+    color:#555;
+    font-style:italic;
+
+}
+
+
+.review-card h4{
+
+    margin-top:15px;
+
+}
+
+
+
+
+/* ================= COUNTER ================= */
+
+
+.counter-section{
+
+    background:#111;
+    color:white;
+
+}
+
+
+.counter-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:80px;
+
+    text-align:center;
+
+}
+
+
+.counter-box h2{
+
+    color:#ff9d00;
+
+}
+
+
+
+
+
+/* ================= FAQ ================= */
+
+
+.faq-box{
+
+    margin:20px auto;
+    max-width:800px;
+
+}
+
+
+.faq-box h3{
+
+    color:#ff7a00;
+
+}
+
+
+
+
+
+/* ================= NEWSLETTER ================= */
+
+
+.newsletter{
+
+    background:
+    linear-gradient(135deg,#ff7a00,#ffb347);
+
+    color:white;
+
+    text-align:center;
+
+}
+
+
+
+.newsletter h2{
+
+    color:white;
+
+}
+
+
+.newsletter-form{
+
+    margin-top:30px;
+
+}
+
+
+
+.newsletter input{
+
+    padding:15px;
+
+    width:300px;
+
+    border:none;
+
+    border-radius:30px;
+
+}
+
+
+.newsletter button{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#111;
+    color:white;
+
+}
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:768px){
+
+
+.hero{
+
+    flex-direction:column;
+    text-align:center;
+    gap:40px;
+
+}
+
+
+.hero h1{
+
+    font-size:32px;
+
+}
+
+
+.hero-buttons{
+
+    justify-content:center;
+    flex-wrap:wrap;
+
+}
+
+
+.book-card{
+
+    width:240px;
+    height:280px;
+
+}
+
+
+
+h2{
+
+    font-size:28px;
+
+}
+
+
+
+.counter-container{
+
+    flex-direction:column;
+    gap:30px;
+
+}
+
+
+.newsletter input{
+
+    width:90%;
+
+}
+
+
+.newsletter button{
+
+    margin-top:15px;
+
+}
+
+
+}
+/* =====================================================
+   SWAMI DIGITAL STORE
+   PREMIUM NAVBAR + FOOTER DESIGN
+===================================================== */
+
+
+/* ================= NAVBAR ================= */
+
+
+.navbar{
+
+    width:100%;
+
+    background:#ffffff;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:
+    0 5px 25px rgba(0,0,0,0.08);
+
+}
+
+
+
+.nav-container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:18px 0;
+
+}
+
+
+
+/* Logo */
+
+
+.logo a{
+
+    text-decoration:none;
+
+    font-size:26px;
+
+    font-weight:800;
+
+    color:#ff7a00;
+
+    letter-spacing:.3px;
+
+    transition:.3s;
+
+}
+
+
+.logo a:hover{
+
+    color:#111;
+
+}
+
+
+
+
+/* Navigation Links */
+
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+    margin-left:auto;
+
+}
+
+
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#222;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    position:relative;
+
+    padding:8px 0;
+
+    transition:.3s;
+
+}
+
+
+
+/* Hover Color */
+
+
+.nav-links a:hover{
+
+    color:#ff7a00;
+
+}
+
+
+
+/* Animated Underline */
+
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:3px;
+
+    background:#ff7a00;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+/* Buy Button */
+
+
+.nav-btn{
+
+    background:
+    linear-gradient(135deg,#ff7a00,#ffb347);
+
+    color:white !important;
+
+    padding:12px 28px !important;
+
+    border-radius:30px;
+
+    box-shadow:
+
+    0 8px 20px rgba(255,122,0,.3);
+
+}
+
+
+
+.nav-btn:hover{
+
+    background:#111;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+.nav-btn::after{
+
+    display:none;
+
+}
+
+
+
+
+/* Mobile Menu Icon */
+
+
+.menu-toggle{
+
+    display:none;
+
+    font-size:30px;
+
+    color:#111;
+
+    cursor:pointer;
+
+}
+
+
+
+
+/* ================= FOOTER ================= */
+
+
+.footer{
+
+    background:#111;
+
+    color:white;
+
+    padding:70px 8% 25px;
+
+}
+
+
+
+.footer-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:45px;
+
+}
+
+
+
+
+.footer h3{
+
+    color:#ff9d00;
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.footer p{
+
+    color:#ccc;
+
+    line-height:1.8;
+
+}
+
+
+
+.footer ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+
+
+.footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+
+
+.footer ul li a{
+
+    color:#ccc;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+
+.footer ul li a:hover{
+
+    color:#ff9d00;
+
+    padding-left:8px;
+
+}
+
+
+
+
+/* Social Icons */
+
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+
+
+.social-icons a{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#222;
+
+    color:white;
+
+    border-radius:50%;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+
+
+.social-icons a:hover{
+
+    background:#ff7a00;
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+/* =====================================
+   SWAMI DIGITAL STORE FOOTER FIX
+===================================== */
+
+
+.footer{
+
+    background:#111;
+
+    color:white;
+
+    padding:70px 8% 20px;
+
+}
+
+
+
+.footer-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:40px;
+
+}
+
+
+
+.footer-box h3{
+
+    color:#ff9d00;
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.footer-box h4{
+
+    color:#ff9d00;
+
+    font-size:20px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.footer-box p{
+
+    color:#ccc;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+
+
+
+
+/* Quick Links + Policies */
+
+
+.footer-box a{
+
+    display:block;
+
+    color:#ccc;
+
+    text-decoration:none;
+
+    margin:12px 0;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+
+
+.footer-box a:hover{
+
+    color:#ff9d00;
+
+    padding-left:10px;
+
+}
+
+
+
+/* Hover Arrow Effect */
+
+
+.footer-box a::before{
+
+    content:"→";
+
+    position:absolute;
+
+    left:-15px;
+
+    opacity:0;
+
+    transition:.3s;
+
+}
+
+
+
+.footer-box a:hover::before{
+
+    opacity:1;
+
+    left:-5px;
+
+}
+
+
+
+
+
+/* Copyright */
+
+
+.copyright{
+
+    max-width:1200px;
+
+    margin:40px auto 0;
+
+    padding-top:20px;
+
+    border-top:1px solid #333;
+
+    text-align:center;
+
+}
+
+
+
+.copyright p{
+
+    color:#999;
+
+    font-size:14px;
+
+}
+
+
+
+
+
+/* Mobile Footer */
+
+
+@media(max-width:768px){
+
+
+.footer{
+
+    padding:50px 5% 20px;
+
+}
+
+
+.footer-container{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+
+
+.footer-box a:hover{
+
+    padding-left:0;
+
+}
+
+
+}
+/* ================= MOBILE RESPONSIVE ================= */
+
+
+@media(max-width:768px){
+
+
+
+.nav-container{
+
+    width:90%;
+
+}
+
+
+
+.logo a{
+
+    font-size:21px;
+
+}
+
+
+
+
+.menu-toggle{
+
+    display:block;
+
+}
+
+
+
+.nav-links{
+
+    position:absolute;
+
+    top:75px;
+
+    left:0;
+
+    width:100%;
+
+    background:white;
+
+    display:none;
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:30px;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.1);
+
+}
+
+
+
+.nav-links.active{
+
+    display:flex;
+
+}
+
+
+
+.nav-links a{
+
+    font-size:17px;
+
+}
+
+
+
+.nav-btn{
+
+    width:150px;
+
+    text-align:center;
+
+}
+
+
+
+}
+.nav-links a.active{
+
+    color:#2563eb;
+    font-weight:600;
+
+}
+.navbar{
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+}
+.nav-links a.active{
+
+    color:#2563eb;
+    font-weight:700;
+
+}
+.nav-links{
+
+    transition:0.3s ease;
+
+}
+
+
+@media(max-width:768px){
+
+.nav-links.active{
+
+    display:flex;
+
+}
+
+}
+
+/* Sticky Navbar */
+
+header.navbar{
+
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:9999;
+
+}
+
+
+/* Space below navbar */
+
+body{
+
+    padding-top:80px;
+
+}
+/* =====================================
+   Premium Navbar Effects
+===================================== */
+
+
+header.navbar{
+
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.3s ease;
+
+}
+
+
+
+/* Navbar Links Hover */
+
+.nav-links a{
+
+    position:relative;
+    transition:0.3s ease;
+
+}
+
+
+.nav-links a:hover{
+
+    color:#2563eb;
+
+}
+
+
+
+/* Underline Animation */
+
+.nav-links a::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#2563eb;
+    transition:0.3s ease;
+
+}
+
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+/* Buy Now Button */
+
+.nav-btn{
+
+    background:#2563eb;
+    color:white !important;
+    padding:10px 22px;
+    border-radius:25px;
+    transition:0.3s ease;
+
+}
+
+
+.nav-btn:hover{
+
+    background:#1d4ed8;
+    transform:translateY(-2px);
+
+}
+
+
+/* ==========================
+   Admin Login Button
+========================== */
+
+.admin-btn{
+
+    background:#f1f5f9;
+
+    color:#334155 !important;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    border:1px solid #e2e8f0;
+
+    transition:.3s ease;
+
+}
+
+
+.admin-btn:hover{
+
+    background:#111827;
+
+    color:white !important;
+
+    transform:translateY(-2px);
+
+}
+.logo a{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+
+}
+
+
+.logo img{
+
+    width:45px;
+    height:45px;
+    object-fit:contain;
+
+}
+
+
+.logo span{
+
+    font-size:24px;
+    font-weight:700;
+    color:#111;
+
+}
+.hero-logo{
+
+    width:90px;
+    height:90px;
+    object-fit:contain;
+    margin-bottom:15px;
+
+}
+
+/* Ebook Product Cover */
+
+.product-image img{
+
+    width:400px;
+    height:600px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+
+}
+/* =========================
+   Product Page Layout
+========================= */
+
+.product-page{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:60px;
+
+    padding:60px 20px;
+
+}
+
+
+/* Left Image */
+
+.product-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+
+/* Right Content */
+
+.product-info{
+
+    flex:1;
+
+    max-width:500px;
+
+}
+
+
+.product-info h1{
+
+    font-size:32px;
+
+    margin-bottom:15px;
+
+}
+
+
+.product-info p{
+
+    font-size:16px;
+
+    line-height:1.7;
+
+    color:#555;
+
+}
+
+
+/* Price */
+
+.price{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin:20px 0;
+
+    color:#ff7a00;
+
+}
+
+
+/* Buttons */
+
+.product-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin:20px 0;
+
+}
+
+
+.product-buttons a{
+
+    padding:12px 25px;
+
+    border-radius:25px;
+
+    text-decoration:none;
+
+}
+
+
+/* Features */
+
+.product-features{
+
+    margin-top:20px;
+
+}
+
+
+.product-features p{
+
+    margin:8px 0;
+
+}
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.product-page{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+
+.product-buttons{
+
+    justify-content:center;
+
+}
+
+}
+
+/* ==========================
+   Premium Product Price
+========================== */
+
+.product-price{
+
+    display:inline-block;
+
+    font-size:38px;
+
+    font-weight:700;
+
+    color:#ff7a00;
+
+    margin:20px 0;
+
+    padding:10px 25px;
+
+    background:linear-gradient(135deg,#fff3e6,#ffffff);
+
+    border-radius:15px;
+
+    border:2px solid #ff7a00;
+
+    box-shadow:0 8px 20px rgba(255,122,0,0.20);
+
+    position:relative;
+
+}
+
+
+/* Price Badge */
+
+.product-price::before{
+
+    content:"Special Price";
+
+    position:absolute;
+
+    top:-14px;
+
+    left:15px;
+
+    background:#111;
+
+    color:white;
+
+    font-size:12px;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+}
+/* Price Discount Box */
+
+.price-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin:20px 0;
+
+}
+
+
+.old-price{
+
+    font-size:22px;
+
+    color:#777;
+
+    text-decoration:line-through;
+
+}
+
+
+.discount{
+
+    background:#e63946;
+
+    color:white;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+
+.new-price{
+
+    font-size:40px;
+
+    font-weight:700;
+
+    color:#ff7a00;
+
+}
+
+
+/* Premium Offer Timer */
+
+.offer-timer{
+
+    width:fit-content;
+
+    background:linear-gradient(135deg,#020024,#090979,#00D4FF);
+
+    color:white;
+
+    padding:20px 35px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.25);
+
+    transition:0.3s ease;
+
+}
+
+
+/* Hover */
+
+.offer-timer:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(255,122,0,0.35);
+
+}
+
+
+
+/* Offer Text */
+
+.offer-timer:first-line{
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+
+
+/* Timer */
+
+#timer{
+
+    margin-top:12px;
+
+    background:#ff7a00;
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:12px;
+
+    font-size:30px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    display:inline-block;
+
+    animation:timerPulse 1.5s infinite;
+
+}
+
+
+
+/* Animation */
+
+@keyframes timerPulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+/* =========================
+   Secure Features
+========================= */
+
+.secure-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    margin-top:25px;
+
+}
+
+
+.secure-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:12px 18px;
+
+    background:#fff7ef;
+
+    border-radius:15px;
+
+    border:1px solid #ffe0c2;
+
+    transition:.3s ease;
+
+}
+
+
+.secure-item:hover{
+
+    transform:translateX(8px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.10);
+
+}
+
+
+.secure-item span{
+
+    font-size:28px;
+
+}
+
+
+.secure-item h4{
+
+    margin:0;
+
+    font-size:16px;
+
+    color:#111;
+
+}
+
+
+.secure-item p{
+
+    margin:3px 0 0;
+
+    font-size:13px;
+
+    color:#666;
+
+}
+
+/* =========================
+   Trending eBook Same Product Card
+========================= */
+
+
+.book-item,
+.ebook-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:60px;
+
+    padding:40px;
+
+    background:#fff;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.10);
+
+    transition:.4s ease;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+/* Hover */
+
+.book-item:hover,
+.ebook-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 30px 60px rgba(0,0,0,.18);
+
+}
+
+
+
+/* Cover */
+
+.book-item img,
+.ebook-card img{
+
+    width:260px;
+
+    height:360px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.20);
+
+    transition:.4s ease;
+
+}
+
+
+
+.book-item:hover img,
+.ebook-card:hover img{
+
+    transform:scale(1.05) rotate(2deg);
+
+}
+
+
+
+/* Right Content */
+
+.book-content{
+
+    flex:1;
+
+}
+
+
+
+/* Title */
+
+.book-item h3,
+.ebook-card h3{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    line-height:1.3;
+
+    margin-bottom:15px;
+
+    color:#111;
+
+}
+
+
+
+/* Description */
+
+.book-item p,
+.ebook-card p{
+
+    font-size:17px;
+
+    line-height:1.8;
+
+    color:#555;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Price */
+
+.book-item h4,
+.ebook-card h4{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    color:#ff7a00;
+
+    margin:15px 0;
+
+}
+
+
+
+/* Buy Button */
+
+.book-item .buy-btn,
+.ebook-card .buy-btn{
+
+    display:inline-block;
+
+    padding:14px 35px;
+
+    background:#111;
+
+    color:#fff;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s ease;
+
+}
+
+
+.book-item .buy-btn:hover,
+.ebook-card .buy-btn:hover{
+
+    background:#ff7a00;
+
+    transform:translateY(-5px);
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.book-item,
+.ebook-card{
+
+    flex-direction:column;
+
+    gap:25px;
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+
+.book-item img,
+.ebook-card img{
+
+    width:220px;
+
+    height:300px;
+
+}
+
+
+}
+
+/* Ebook Main Title Hover */
+
+.product-content h1{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:#111;
+
+    cursor:pointer;
+
+    transition:0.4s ease;
+
+}
+
+
+/* Hover Effect */
+
+.product-content h1:hover{
+
+    color:#ff7a00;
+
+    transform:translateX(10px);
+
+    text-shadow:
+    0 8px 20px rgba(255,122,0,0.35);
+
+}

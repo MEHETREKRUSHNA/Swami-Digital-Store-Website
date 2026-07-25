@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="mr">
+
+<head>
+
+
+
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin-style.css">
+    <script>
+
+if(localStorage.getItem("adminLogin") !== "true"){
+
+window.location.href="admin-login.html";
+
+}
+
+</script>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Admin Dashboard | Swami Digital Store
+</title>
+
+
+
+
+
+</head>
+
+
+<body>
+
+<button id="sidebarToggle" class="menu-btn">
+☰
+</button>
+
+
+
+
+<div class="admin-sidebar">
+
+<a href="admin.html" class="active">
+📊 Dashboard
+</a>
+<h2>
+📚 Swami Admin
+</h2>
+
+
+<a href="admin.html">
+📊 Dashboard
+</a>
+
+
+<a href="#ebooks">
+📚 eBooks
+</a>
+
+
+<a href="#">
+📦 Orders
+</a>
+
+
+<a href="#">
+👥 Customers
+</a>
+
+
+<a href="#">
+⚙️ Settings
+</a>
+
+
+<a href="#" onclick="logout()">
+🚪 Logout
+</a>
+
+
+</div>
+
+
+
+<section class="admin-dashboard">
+
+
+<div class="admin-title">
+
+<h1>
+📊 Swami Digital Store Admin
+</h1>
+<button onclick="logout()">
+Logout
+</button>
+<p>
+Order Management Dashboard
+</p>
+
+</div>
+
+
+
+<div class="dashboard-cards">
+
+
+<div class="admin-card">
+
+<h2 id="totalOrders">
+0
+</h2>
+
+<p>
+📦 Total Orders
+</p>
+
+</div>
+
+
+
+<div class="admin-card">
+
+<h2 id="totalRevenue">
+₹0
+</h2>
+
+<p>
+💰 Total Revenue
+</p>
+
+</div>
+
+
+
+<div class="admin-card">
+
+<h2 id="totalBooks">
+0
+</h2>
+
+<p>
+📚 eBooks Sold
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+</div>
+
+<div class="chart-box">
+
+
+<h2>
+📈 Monthly Revenue
+</h2>
+
+
+<div class="chart">
+
+
+<div class="bar" style="height:40%"></div>
+
+<div class="bar" style="height:70%"></div>
+
+<div class="bar" style="height:55%"></div>
+
+<div class="bar" style="height:90%"></div>
+
+<div class="bar" style="height:65%"></div>
+
+
+</div>
+
+
+</div>
+
+
+<div class="order-table">
+
+
+<h2>
+Recent Orders
+</h2>
+<input 
+type="text" 
+id="searchOrder"
+placeholder="🔍 Search Customer..."
+>
+
+
+<table id="orderTable">
+
+<tr>
+
+<th>Date</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Mobile</th>
+
+<th>eBook</th>
+
+<th>Payment ID</th>
+
+<th>Status</th>
+
+</tr>
+
+</table>
+
+
+</div>
+
+
+
+</section>
+
+
+<section id="ebooks" class="ebook-management">
+
+
+<h2>
+📚 eBook Management
+</h2>
+
+
+
+<div class="ebook-form">
+
+
+<input 
+type="text"
+id="bookTitle"
+placeholder="eBook Title">
+
+
+
+<input 
+type="number"
+id="bookPrice"
+placeholder="Price">
+
+
+
+<input 
+type="text"
+id="bookCategory"
+placeholder="Category">
+
+
+
+<input 
+type="text"
+id="bookLink"
+placeholder="Download Link">
+
+
+
+<button onclick="addBook()">
+
+Add eBook
+
+</button>
+
+
+</div>
+
+
+
+
+<table id="ebookTable">
+
+
+<tr>
+
+<th>
+Title
+</th>
+
+
+<th>
+Price
+</th>
+
+
+<th>
+Category
+</th>
+
+
+<th>
+Action
+</th>
+
+
+</tr>
+
+
+</table>
+
+
+</section>
+
+
+
+<script src="js/include.js"></script>
+
+
+<script src="js/admin.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,504 @@
+/* =====================================
+   SWAMI DIGITAL STORE
+   PROFESSIONAL ADMIN DASHBOARD v2
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+
+}
+
+
+
+/* ================= SIDEBAR ================= */
+
+
+.admin-sidebar{
+
+    position:fixed;
+
+    left:0;
+    top:0;
+
+    width:250px;
+
+    height:100vh;
+
+    background:#0f172a;
+
+    padding:25px 20px;
+
+    transition:.3s;
+
+    z-index:1000;
+
+}
+
+
+
+.admin-sidebar h2{
+
+    color:white;
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    font-size:22px;
+
+}
+
+
+
+.admin-sidebar a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:#cbd5e1;
+
+    padding:14px 15px;
+
+    margin-bottom:10px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+
+.admin-sidebar a:hover,
+.admin-sidebar a.active{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+
+/* ================= MAIN ================= */
+
+
+.admin-dashboard,
+.ebook-management{
+
+    margin-left:250px;
+
+    padding:35px;
+
+}
+
+
+
+/* ================= HEADER ================= */
+
+
+.admin-title{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    margin-bottom:30px;
+
+}
+
+
+
+.admin-title h1{
+
+    font-size:28px;
+
+}
+
+
+
+.admin-title button{
+
+    background:#ef4444;
+
+    border:none;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+}
+
+
+
+/* ================= CARDS ================= */
+
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.admin-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.07);
+
+    transition:.3s;
+
+}
+
+
+
+.admin-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.admin-card h2{
+
+    font-size:35px;
+
+    color:#2563eb;
+
+}
+
+
+
+.admin-card p{
+
+    color:#64748b;
+
+}
+
+
+
+
+/* ================= CHART ================= */
+
+
+.chart-box,
+.order-table,
+.ebook-management{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    margin-top:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.07);
+
+}
+
+
+
+.chart{
+
+    height:250px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:25px;
+
+}
+
+
+
+.bar{
+
+    width:45px;
+
+    background:#2563eb;
+
+    border-radius:10px 10px 0 0;
+
+}
+
+
+
+
+/* ================= TABLE ================= */
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+}
+
+
+th{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+th,td{
+
+    padding:14px;
+
+    border-bottom:1px solid #eee;
+
+    text-align:left;
+
+}
+
+
+
+/* ================= INPUT ================= */
+
+
+input{
+
+    padding:14px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    outline:none;
+
+}
+
+
+button{
+
+    cursor:pointer;
+
+}
+
+
+
+
+/* ================= EBOOK FORM ================= */
+
+
+.ebook-form{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+}
+
+
+
+.ebook-form button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+}
+
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:768px){
+
+
+.admin-sidebar{
+
+    width:70px;
+
+}
+
+
+.admin-sidebar h2{
+
+    font-size:0;
+
+}
+
+
+.admin-sidebar a{
+
+    font-size:0;
+
+    justify-content:center;
+
+}
+
+
+.admin-sidebar a:first-letter{
+
+    font-size:22px;
+
+}
+
+
+
+.admin-dashboard,
+.ebook-management{
+
+    margin-left:70px;
+
+    padding:20px;
+
+}
+
+
+
+.dashboard-cards{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.admin-title{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+.ebook-form{
+
+    grid-template-columns:1fr;
+
+}
+
+
+}
+/* Sidebar Toggle Button */
+
+.menu-btn{
+
+    position:fixed;
+
+    top:20px;
+    left:20px;
+
+    z-index:9999;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 15px;
+
+    border-radius:10px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+}
+
+
+/* Sidebar Animation */
+
+.admin-sidebar{
+
+    transition:0.3s ease;
+
+}
+
+
+@media(max-width:768px){
+
+
+.admin-sidebar{
+
+    left:-260px;
+
+}
+
+
+.admin-sidebar.active{
+
+    left:0;
+
+}
+
+
+.admin-dashboard,
+.ebook-management{
+
+    margin-left:0;
+
+}
+
+}
+/* Sidebar Hide Fix */
+
+.admin-sidebar{
+    transition:0.3s ease;
+}
+
+
+.admin-sidebar.hide{
+
+    left:-260px !important;
+
+}
